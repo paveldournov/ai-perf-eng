@@ -272,3 +272,6 @@ Thin-content social posts saved by the user; recorded as a grouped list, not ind
 ### Social bookmarks (self-email sweep 2026-11-15)
 Thin-content social posts saved by the user; recorded as a grouped list, not individual entries.
 - SHADOWPREFILL: Keeping Your Next Model Warm for Per-Step Model Routing in Agentic LLM Serving — Mark Russinovich, LinkedIn (2026-11-11). [lnkd.in/p/gd8QQzr6](https://lnkd.in/p/gd8QQzr6) — paper: [arxiv.org/abs/2611.13176](https://arxiv.org/abs/2611.13176)
+### Social bookmarks (self-email sweep 2026-11-22)
+Thin-content social posts saved by the user; recorded as a grouped list, not individual entries.
+- Autonomous inference — Simon Mo (@simon_mo_), X (2026-11-19). [x.com/simon_mo_/status/2123133742063706343](https://x.com/simon_mo_/status/2123133742063706343) — post text not retrievable (X blocked automated access).
