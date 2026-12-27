@@ -269,3 +269,6 @@ Thin-content social posts saved by the user; recorded as a grouped list, not ind
 Thin-content social posts saved by the user; recorded as a grouped list, not individual entries.
 - From CUDA to AMD Expert parallel serving — @jino_rohit (2026-11-07). [x.com/jino_rohit/status/2118924430667846067](https://x.com/jino_rohit/status/2118924430667846067)
 - Qwen FS Post — @thevixhal (2026-11-04). [x.com/thevixhal/status/2117641713036759494](https://x.com/thevixhal/status/2117641713036759494)
+### Social bookmarks (self-email sweep 2026-11-15)
+Thin-content social posts saved by the user; recorded as a grouped list, not individual entries.
+- SHADOWPREFILL: Keeping Your Next Model Warm for Per-Step Model Routing in Agentic LLM Serving — Mark Russinovich, LinkedIn (2026-11-11). [lnkd.in/p/gd8QQzr6](https://lnkd.in/p/gd8QQzr6) — paper: [arxiv.org/abs/2611.13176](https://arxiv.org/abs/2611.13176)
